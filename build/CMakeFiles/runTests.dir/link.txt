@@ -1,0 +1,1 @@
+/usr/bin/c++  -Werror=maybe-uninitialized CMakeFiles/runTests.dir/tests/tests.cpp.o CMakeFiles/runTests.dir/src/FixedMemoryResource.cpp.o CMakeFiles/runTests.dir/src/DoublyLinkedList.cpp.o -o runTests  lib/libgtest_main.a lib/libgtest.a -lpthread 

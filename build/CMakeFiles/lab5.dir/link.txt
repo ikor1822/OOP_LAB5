@@ -1,0 +1,1 @@
+/usr/bin/c++  -Werror=maybe-uninitialized CMakeFiles/lab5.dir/src/main.cpp.o CMakeFiles/lab5.dir/src/FixedMemoryResource.cpp.o CMakeFiles/lab5.dir/src/DoublyLinkedList.cpp.o -o lab5 

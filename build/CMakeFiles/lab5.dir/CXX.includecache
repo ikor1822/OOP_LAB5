@@ -1,0 +1,42 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../include/DoublyLinkedList.h
+memory_resource
+-
+iostream
+-
+
+../include/FixedMemoryResource.h
+memory_resource
+-
+vector
+-
+
+/workspaces/OOP_lab5/src/DoublyLinkedList.cpp
+DoublyLinkedList.h
+/workspaces/OOP_lab5/src/DoublyLinkedList.h
+
+/workspaces/OOP_lab5/src/FixedMemoryResource.cpp
+FixedMemoryResource.h
+/workspaces/OOP_lab5/src/FixedMemoryResource.h
+iostream
+-
+stdexcept
+-
+
+/workspaces/OOP_lab5/src/main.cpp
+FixedMemoryResource.h
+/workspaces/OOP_lab5/src/FixedMemoryResource.h
+DoublyLinkedList.h
+/workspaces/OOP_lab5/src/DoublyLinkedList.h
+iostream
+-
+string
+-
+
